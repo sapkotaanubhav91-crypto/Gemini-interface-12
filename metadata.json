@@ -1,0 +1,8 @@
+{
+  "name": "Gemini UI Clone",
+  "description": "A pixel-perfect recreation of the Gemini interface featuring Gemini 3.0 Pro, Flash 2.5, Image Generation, and Search Grounding.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
